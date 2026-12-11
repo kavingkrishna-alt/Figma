@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saveetha Sports Day</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1 class="main-heading">SAVEETHA SPORTS DAY 2026</h1>
+
+    <div class="container">
+
+        <!-- HOME PAGE -->
+        <div class="phone home">
+
+            <div class="college-logo">
+                <h2>SAVEETHA</h2>
+                <p>ENGINEERING COLLEGE</p>
+                <small>EDUCATION FOR EXCELLENCE</small>
+            </div>
+
+            <div class="home-content">
+                <div class="college-emblem">🏆</div>
+
+                <h2>SPORTS DAY EVENTS</h2>
+                <p>Welcome to Sports Day 2026</p>
+
+                <button class="login-btn" onclick="showMessage()">
+                    LOGIN
+                </button>
+
+                <button class="register-btn"
+                    onclick="document.getElementById('registration').scrollIntoView({behavior:'smooth'})">
+                    REGISTER
+                </button>
+            </div>
+
+            <div class="sports-art">
+                🏃 🏃‍♂️ 🏃
+            </div>
+
+            <p class="tagline">"BORN TO WIN"</p>
+
+        </div>
+
+        <!-- EVENTS PAGE -->
+        <div class="phone events">
+
+            <h2 class="event-heading">SPORTS DAY EVENTS</h2>
+
+            <div class="event-list">
+                <p>★ &nbsp; CRICKET</p>
+                <p>★ &nbsp; BADMINTON</p>
+                <p>★ &nbsp; VOLLEYBALL</p>
+                <p>★ &nbsp; 100 MTS</p>
+                <p>★ &nbsp; 200 MTS</p>
+                <p>★ &nbsp; 400 MTS</p>
+                <p>★ &nbsp; 4×100 RELAY</p>
+            </div>
+
+            <div class="event-art">
+                🏃‍♀️ 🏃 🏃‍♂️
+            </div>
+
+            <p class="event-footer">PLAY WITH PASSION!</p>
+
+        </div>
+
+        <!-- REGISTRATION PAGE -->
+        <div class="phone registration" id="registration">
+
+            <h2 class="form-heading">EVENT REGISTRATION FORM</h2>
+            <p class="form-subtitle">Fill in the details</p>
+
+            <form id="registrationForm">
+
+                <input type="text" name="fullname"
+                    placeholder="Full Name" required>
+
+                <select name="gender" required>
+                    <option value="">Gender</option>
+                    <option>Male</option>
+                    <option>Female</option>
+                    <option>Other</option>
+                </select>
+
+                <input type="number" name="age"
+                    placeholder="Age" min="1" max="100" required>
+
+                <input type="text" name="registerNumber"
+                    placeholder="Register Number" required>
+
+                <input type="text" name="department"
+                    placeholder="Department" required>
+
+                <input type="tel" name="mobile"
+                    placeholder="Mobile Number"
+                    pattern="[0-9]{10}" maxlength="10" required>
+
+                <input type="email" name="email"
+                    placeholder="Email ID" required>
+
+                <select name="event" required>
+                    <option value="">Events To Register</option>
+                    <option>Cricket</option>
+                    <option>Badminton</option>
+                    <option>Volleyball</option>
+                    <option>100 MTS</option>
+                    <option>200 MTS</option>
+                    <option>400 MTS</option>
+                    <option>4×100 Relay</option>
+                </select>
+
+                <button type="submit" class="submit-btn">
+                    REGISTER
+                </button>
+
+            </form>
+
+            <p class="form-footer">ALL THE BEST!</p>
+
+        </div>
+
+    </div>
+
+    <footer>
+        Developed by: Kiran | 26014662
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
